@@ -70,6 +70,6 @@ pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 jupyter notebook
 ```
 
-## 👤 Author
+## 🧑‍💻 Author
 
-**Manasvi Patidar** · [GitHub](https://github.com/<manasvi-patidar>)
+**Manasvi Patidar**
