@@ -86,6 +86,26 @@ The project uses the **DataCo Supply Chain Dataset**, containing historical supp
 - **Customer Segment:** Consumer customers contributed the largest share of late-risk orders (51.80%).
 - **Statistical Analysis:** Shipping Mode showed a significant association with late-delivery risk (Cramér's V = 0.46), while Market showed no significant association.
 
+## 📊 Project Visualizations
+
+### Exploratory Data Analysis
+
+|                 Shipping Duration Analysis                 |               Shipping Mode Analysis               |
+| :--------------------------------------------------------: | :------------------------------------------------: |
+| ![Shipping Duration](visualizations/shipping_duration.png) | ![Shipping Mode](visualizations/shipping_mode.png) |
+
+|                Customer Segment Analysis                 |                Regional Analysis                 |
+| :------------------------------------------------------: | :----------------------------------------------: |
+| ![Customer Segment](visualizations/customer_segment.png) | ![Order Region](visualizations/order_region.png) |
+
+|              Order Volume Analysis               |                      Monthly Sales Trend                       |
+| :----------------------------------------------: | :------------------------------------------------------------: |
+| ![Order Volume](visualizations/order_volume.png) | ![Monthly Sales Trend](visualizations/monthly_sales_trend.png) |
+
+|                      Correlation Heatmap                       |                       Regional Business Prioritization                       |
+| :------------------------------------------------------------: | :--------------------------------------------------------------------------: |
+| ![Correlation Heatmap](visualizations/correlation_heatmap.png) | ![Regional Business Priority](visualizations/regional_business_priority.png) |
+
 ## 🤖 Model Performance & Evaluation
 
 Three classification models were trained and evaluated on the same test dataset of 13,151 records.
