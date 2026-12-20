@@ -66,24 +66,6 @@ The project uses the **DataCo Supply Chain Dataset**, containing historical supp
 - **Development Environment:** Jupyter Notebook
 - **Version Control:** Git & GitHub
 
-## 📁 Project Structure
-
-```text
-OrderToDoor/
-│
-├── data/
-│
-├── notebooks/
-│   └── 01_supply_chain_analysis.ipynb
-│
-├── reports/
-│
-├── visualizations/
-│
-├── .gitignore
-└── README.md
-```
-
 ## ⚙️ Project Workflow
 
 1. **Data Cleaning:** Inspected dataset structure, handled missing values and duplicates, and prepared data for analysis.
@@ -129,12 +111,23 @@ Logistic Regression achieved the highest F1-score among the three models and was
 
 **Model Selection:** F1-score was used as the primary selection metric because it balances Precision and Recall, considering both false positives and false negatives.
 
-## 🚀 Future Improvements
+## 📁 Project Structure
 
-- Hyperparameter tuning and cross-validation.
-- Experiment with advanced classification algorithms.
-- Improve late-delivery prediction performance.
-- Develop an interactive analytics dashboard.
+```text
+OrderToDoor/
+│
+├── data/
+│
+├── notebooks/
+│   └── 01_supply_chain_analysis.ipynb
+│
+├── reports/
+│
+├── visualizations/
+│
+├── .gitignore
+└── README.md
+```
 
 ## ⚙️ Installation & Execution
 
@@ -144,6 +137,13 @@ cd supply-chain-analytics-and-delivery-prediction
 pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 jupyter notebook
 ```
+
+## 🚀 Future Improvements
+
+- Hyperparameter tuning and cross-validation.
+- Experiment with advanced classification algorithms.
+- Improve late-delivery prediction performance.
+- Develop an interactive analytics dashboard.
 
 ## 👨‍💻 Author
 
