@@ -133,15 +133,21 @@ Logistic Regression achieved the highest F1-score among the three models and was
 
 ## 📁 Project Structure
 
-```text
+```
 OrderToDoor/
 │
 ├── data/
+│   ├── raw/
+│   │   ├── DataCoSupplyChainDataset.csv
+│   │   └── DescriptionDataCoSupplyChain.csv
+│   └── processed/
+│       └── cleaned_supply_chain.csv
 │
 ├── notebooks/
 │   └── 01_supply_chain_analysis.ipynb
 │
 ├── reports/
+│   └── Business_Insights.md
 │
 ├── visualizations/
 │
